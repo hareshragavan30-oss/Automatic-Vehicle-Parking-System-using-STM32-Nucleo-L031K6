@@ -120,6 +120,8 @@ The parking-slot information is also displayed on the **Wokwi Serial Monitor** u
 ---
 
 ## Circuit Connections
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/bed79dfd-47a7-47c2-969f-2f17903516e7" />
+
 
 ### Slot 1 Pushbutton
 
