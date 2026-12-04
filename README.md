@@ -121,6 +121,7 @@ The parking-slot information is also displayed on the **Wokwi Serial Monitor** u
 
 ## Circuit Connections
 
+
 ### Slot 1 Pushbutton
 
 | Pushbutton Terminal | STM32 Connection |
@@ -241,7 +242,7 @@ For this Wokwi experiment, pushbuttons are used to **simulate vehicle detection*
 
 A button press represents a change in the parking-slot condition.
 
-~~~text
+text
 Wokwi Simulation            Actual System
 
 Pushbutton             ->   IR/Ultrasonic Sensor
@@ -251,11 +252,11 @@ Button Press           ->   Vehicle Detected
 Button Press Again     ->   Vehicle Leaves
 
 PB3 LED                ->   Parking Full Indicator
-~~~
+
 
 This makes it easy to understand and test the parking-control logic without requiring an actual vehicle sensor.
 
----
+
 
 ## Procedure
 
@@ -277,43 +278,41 @@ This makes it easy to understand and test the parking-control logic without requ
 16. Verify that the onboard LED turns **ON when both parking slots are occupied**.
 17. Press a slot button again to simulate the vehicle leaving the parking space.
 
----
+
 
 ## Expected Output
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/7b5410a8-45b9-4cfc-b240-1dabacaf3a86" />
 
 ### Initially – Both Slots Available
 
-~~~text
+text
 Slot 1: AVAILABLE
 Slot 2: AVAILABLE
 Available Slots: 2
 Parking Status: SPACE AVAILABLE
 Entry Gate: OPEN
-~~~
+
 
 ### Vehicle in Slot 1
 
-~~~text
+text
 Slot 1: OCCUPIED
 Slot 2: AVAILABLE
 Available Slots: 1
 Parking Status: SPACE AVAILABLE
 Entry Gate: OPEN
-~~~
 
 ### Both Slots Occupied
 
-~~~text
+text
 Slot 1: OCCUPIED
 Slot 2: OCCUPIED
 Available Slots: 0
 Parking Status: FULL
 Entry Gate: CLOSED
-~~~
 
 The onboard LED connected to **PB3** turns **ON** when the parking area is full.
 
----
 
 ## Working
 
@@ -333,7 +332,7 @@ If one or more parking slots are available, the LED remains **OFF**.
 
 The status of each parking slot, number of available spaces, parking condition, and entry-gate status are transmitted through **USART2** and displayed on the **Wokwi Serial Monitor**.
 
----
+
 
 ## Applications
 
@@ -345,7 +344,7 @@ The status of each parking slot, number of available spaces, parking condition, 
 - Smart city parking systems
 - Residential parking management
 
----
+
 
 ## Result
 
